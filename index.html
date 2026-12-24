@@ -1,0 +1,1552 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>नवोदय ट्यूशन क्लासेज | शिक्षक: श्री चंदर प्रकाश सर | Navodaya Tuition Classes</title>
+  
+  <!-- Google Fonts: Inter & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Navodaya Custom Styles -->
+  <link rel="stylesheet" href="css/navodaya.css">
+</head>
+<body>
+
+  <!-- ====================================================================
+       Top Notification Marquee Ticker
+       ==================================================================== -->
+  <div class="top-ticker">
+    <div class="container ticker-inner">
+      <div class="ticker-badge">
+        <i class="fa-solid fa-bullhorn"></i> ताजा सूचना
+      </div>
+      <div class="ticker-content">
+        <span class="ticker-text" id="topTickerMessage">
+          📢 नवोदय ट्यूशन क्लासेज — मुख्य शिक्षक: श्री चंदर प्रकाश सर | JNVST नवोदय प्रवेश परीक्षा (कक्षा 6 व 9) विशेष कोचिंग | सभी छात्र अपना नाम व 10 अंकों का फोन नंबर दर्ज कर लॉगिन करें और शिक्षक द्वारा प्रदत्त गृहकार्य (Homework) पाएं! 🇮🇳
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       Main Header & Navigation Bar
+       ==================================================================== -->
+  <header class="main-header">
+    <div class="header-container">
+      
+      <!-- Brand & Teacher Branding -->
+      <div class="logo-brand" onclick="NavodayaApp.switchTab('home')" style="cursor:pointer;">
+        <div class="emblem-wrapper" style="padding:0; overflow:hidden; border:2px solid var(--saffron);">
+          <img src="images/chander-prakash.jpg" alt="श्री चंदर प्रकाश सर" class="teacher-photo-circle">
+        </div>
+        <div class="brand-text">
+          <h1>नवोदय ट्यूशन क्लासेज <span style="font-size:0.72rem; background:#fef3c7; color:#b45309; padding:2px 8px; border-radius:12px; border:1px solid #fde68a;">JNVST</span></h1>
+          <span class="brand-tagline">शिक्षक: <strong>श्री चंदर प्रकाश सर (Chander Prakash)</strong></span>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <ul class="nav-links">
+        <li>
+          <button class="nav-link-btn active" data-nav-target="home">
+            <i class="fa-solid fa-house"></i> <span>होम (Home)</span>
+          </button>
+        </li>
+        <li>
+          <button class="nav-link-btn" data-nav-target="student-portal">
+            <i class="fa-solid fa-user-graduate"></i> <span>छात्र पोर्टल (My Hub)</span>
+            <span class="badge-count stat-my-pending" style="background:#ef4444; color:#fff;" title="बाकी होमवर्क">0</span>
+          </button>
+        </li>
+        <li>
+          <button class="nav-link-btn" data-nav-target="homework">
+            <i class="fa-solid fa-book-open"></i> <span>गृहकार्य (Homework)</span>
+            <span class="badge-count stat-count-homework" style="background:#2563eb; color:#fff;">0</span>
+          </button>
+        </li>
+        <li>
+          <button class="nav-link-btn" data-nav-target="teacher-portal">
+            <i class="fa-solid fa-chalkboard-user"></i> <span>शिक्षक पोर्टल (Teacher)</span>
+          </button>
+        </li>
+        <li>
+          <button class="nav-link-btn" data-nav-target="notes">
+            <i class="fa-solid fa-book-bookmark"></i> <span>नोट्स व PDF</span>
+            <span class="badge-count stat-count-notes">0</span>
+          </button>
+        </li>
+        <li>
+          <button class="nav-link-btn" data-nav-target="students">
+            <i class="fa-solid fa-users"></i> <span>छात्र डायरेक्टरी</span>
+            <span class="badge-count stat-count-students">0</span>
+          </button>
+        </li>
+        <li>
+          <button class="nav-link-btn" data-nav-target="chat">
+            <i class="fa-solid fa-comments"></i> <span>डाउट चौपाल</span>
+            <span class="badge-count" style="background:#22c55e; color:#fff;">LIVE</span>
+          </button>
+        </li>
+      </ul>
+
+      <!-- Header Actions: Sync Status, User Session & Teacher Button -->
+      <div class="header-actions">
+        <span class="sync-status-badge sync-local" id="syncStatusBadge" title="डेटा सिंक स्थिति">
+          <span class="sync-dot"></span> Local Mode
+        </span>
+        <div id="headerUserGreeting"></div>
+        
+        <button class="btn-admin" data-nav-target="teacher-portal" title="शिक्षक चंदर प्रकाश सर कंट्रोल पैनल">
+          <i class="fa-solid fa-shield-halved" style="color:var(--saffron-dark);"></i>
+          <span>शिक्षक पैनल</span>
+        </button>
+
+        <button class="mobile-toggle" id="btnMobileMenu" title="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ====================================================================
+       TAB 1: HOME (मुख्य पृष्ठ - Teacher Chander Prakash & Navodaya Tuition)
+       ==================================================================== -->
+  <main class="tab-content active" id="tab-home">
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        
+        <!-- Left Hero Content -->
+        <div class="hero-info">
+          <div class="hero-pill" style="display:inline-flex; align-items:center; gap:10px; padding:5px 14px 5px 6px;">
+            <img src="images/chander-prakash.jpg" alt="श्री चंदर प्रकाश सर" class="hero-teacher-mini-photo">
+            <span>मुख्य शिक्षक: <strong style="color:#fff;">श्री चंदर प्रकाश सर (Teacher Chander Prakash)</strong></span>
+          </div>
+          
+          <h2 class="hero-title">
+            नवोदय ट्यूशन क्लासेज — <span>शिक्षक: चंदर प्रकाश</span>
+          </h2>
+          
+          <p class="hero-lead">
+            <strong>Teacher Chander Prakash (श्री चंदर प्रकाश सर)</strong> द्वारा संचालित <strong>Navodaya Tuition Classes</strong> में आपका स्वागत है। विद्यार्थी अपना <strong>नाम और 10 अंकों का फोन नंबर</strong> दर्ज कर तुरंत लॉगिन करें — लॉगिन के बाद शिक्षक द्वारा दिया गया <strong>गृहकार्य, नोटिस, नोट्स व अंक</strong> सीधे आपके सामने खुल जाएंगे।
+          </p>
+
+          <div class="hero-ctas">
+            <button class="btn-saffron" onclick="NavodayaApp.promptStudentLogin()">
+              <i class="fa-solid fa-right-to-bracket"></i> छात्र लॉगिन (Student Login)
+            </button>
+            <button class="btn-primary" data-nav-target="student-portal" style="background:rgba(255,255,255,0.18); border:1px solid rgba(255,255,255,0.4);">
+              <i class="fa-solid fa-clipboard-check"></i> शिक्षक का गृहकार्य देखें
+            </button>
+            <button class="btn-primary" data-nav-target="teacher-portal" style="background:rgba(255,255,255,0.18); border:1px solid rgba(255,255,255,0.4);">
+              <i class="fa-solid fa-chalkboard-user"></i> शिक्षक पोर्टल (चंदर प्रकाश सर)
+            </button>
+          </div>
+
+          <!-- Quick Stats Row -->
+          <div class="hero-stats-row">
+            <div class="hero-stat">
+              <h4 class="stat-count-students">0</h4>
+              <p>पंजीकृत छात्र</p>
+            </div>
+            <div class="hero-stat">
+              <h4 class="stat-count-homework">0</h4>
+              <p>सक्रिय गृहकार्य</p>
+            </div>
+            <div class="hero-stat">
+              <h4 class="stat-count-submissions">0</h4>
+              <p>सबमिट किए गए हल</p>
+            </div>
+            <div class="hero-stat">
+              <h4 class="stat-count-notes">0</h4>
+              <p>स्टडी नोट्स व ट्रिक्स</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Instant Student Login by Name & Phone No. -->
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <h3><i class="fa-solid fa-id-badge" style="color:var(--saffron-dark);"></i> छात्र लॉगिन (Student Login)</h3>
+            <span><i class="fa-solid fa-chalkboard-user" style="color:#2563eb;"></i> चंदर प्रकाश सर</span>
+          </div>
+
+          <!-- Shown when already logged in -->
+          <div id="heroAlreadyLoggedBox" style="display:none; text-align:center; padding:12px 4px;">
+            <div style="width:62px; height:62px; border-radius:50%; background:#ecfdf5; color:#059669; display:flex; align-items:center; justify-content:center; font-size:1.8rem; margin:0 auto 12px;">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h4 style="color:var(--primary); font-size:1.15rem; margin-bottom:4px;">आप लॉगिन हैं: <span id="heroLoggedStudentName">-</span></h4>
+            <p style="font-size:0.86rem; color:#64748b; margin-bottom:18px;">📞 <span id="heroLoggedStudentPhone">-</span> &bull; शिक्षक: चंदर प्रकाश सर</p>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              <button type="button" class="btn-saffron" style="width:100%; justify-content:center; padding:12px;" onclick="NavodayaApp.switchTab('student-portal')">
+                <i class="fa-solid fa-book-open"></i> मेरा गृहकार्य व नोटिस देखें
+              </button>
+              <button type="button" class="btn-primary" style="width:100%; justify-content:center; padding:11px; background:#059669;" onclick="NavodayaHomework.openSubmitHomeworkModal('DIRECT')">
+                <i class="fa-solid fa-paper-plane"></i> सर को होमवर्क भेजें
+              </button>
+              <button type="button" class="btn-primary" style="width:100%; justify-content:center; padding:9px; background:#f1f5f9; color:#334155;" onclick="NavodayaApp.logoutStudent()">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i> लॉगआउट / छात्र बदलें
+              </button>
+            </div>
+          </div>
+
+          <form id="heroStudentLoginForm">
+            <div class="form-group">
+              <label class="form-label">विद्यार्थी का नाम (Student Full Name) <span class="req">*</span></label>
+              <div class="input-with-icon">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="heroStudentName" class="input-control" placeholder="उदा: राहुल कुमार वर्मा / Aman Sharma" autocomplete="name" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">मोबाइल नंबर (Phone Number - 10 अंक) <span class="req">*</span></label>
+              <div class="input-with-icon">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" id="heroStudentPhone" class="input-control" placeholder="10 अंक मोबाइल नंबर (उदा: 9876543210)" inputmode="numeric" maxlength="12" autocomplete="tel" required>
+              </div>
+              <div id="heroStudentPhoneError" class="field-error-text"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">कक्षा / नवोदय बैच चुनें <span class="req">*</span></label>
+              <div class="input-with-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <select id="heroStudentBatch" class="input-control" style="background:#fff;">
+                  <option value="नवोदय प्रवेश परीक्षा 2026-27 (कक्षा 6 बैच)">कक्षा 5 (नवोदय कक्षा 6 प्रवेश परीक्षा बैच)</option>
+                  <option value="नवोदय पार्श्व प्रवेश परीक्षा 2026-27 (कक्षा 9 बैच)">कक्षा 8 (नवोदय कक्षा 9 पार्श्व प्रवेश बैच)</option>
+                  <option value="अंकगणित व मानसिक योग्यता स्पीड-ट्रिक बैच">अंकगणित व मानसिक योग्यता स्पेशल बैच</option>
+                  <option value="कक्षा 10वीं बोर्ड परीक्षा तैयारी बैच">कक्षा 10वीं बोर्ड परीक्षा बैच</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-saffron" style="width:100%; justify-content:center; padding:13px; font-size:1rem; margin-top:8px;">
+              <i class="fa-solid fa-right-to-bracket"></i> लॉगिन करें और शिक्षक का होमवर्क देखें
+            </button>
+
+            <p style="font-size:0.78rem; color:#64748b; text-align:center; margin-top:10px;">
+              <i class="fa-solid fa-shield-check" style="color:#16a34a;"></i> नए छात्र का नाम व नंबर पहली बार दर्ज करने पर स्वतः पंजीकृत होकर शिक्षक चंदर प्रकाश सर को दिखता है।
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Teacher Chander Prakash Spotlight Banner on Front Page -->
+    <section class="section-pad" style="padding-top:20px; padding-bottom:30px;">
+      <div class="container">
+        
+        <div class="teacher-spotlight-card">
+          <div class="teacher-photo-col">
+            <img src="images/chander-prakash.jpg" alt="श्री चंदर प्रकाश सर" class="teacher-spotlight-img">
+            <span class="teacher-tag-badge"><i class="fa-solid fa-star"></i> मुख्य मार्गदर्शक</span>
+          </div>
+
+          <div class="teacher-info-col">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:10px;">
+              <div>
+                <h3>श्री चंदर प्रकाश (Teacher Shri Chander Prakash)</h3>
+                <div class="teacher-designation">
+                  संस्थापक व मुख्य शिक्षक — नवोदय ट्यूशन क्लासेज (Navodaya Tuition Classes)
+                </div>
+              </div>
+
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <a href="https://wa.me/918239092704?text=नमस्ते%20चंदर%20प्रकाश%20सर,%20मैं%20नवोदय%20ट्यूशन%20क्लास%20के%20बारे%20में%20जानकारी%20चाहता%20हूँ।" target="_blank" rel="noopener noreferrer" class="btn-saffron" style="padding:8px 16px; font-size:0.85rem; background:#16a34a; border-color:#16a34a;">
+                  <i class="fa-brands fa-whatsapp"></i> WhatsApp (8239092704)
+                </a>
+                <button type="button" class="btn-primary" style="padding:8px 16px; font-size:0.85rem; background:#7c3aed;" onclick="NavodayaChat.openVideoCallModal()">
+                  <i class="fa-solid fa-video"></i> वीडियो कॉल
+                </button>
+                <button class="btn-primary" data-nav-target="teacher-portal" style="padding:8px 16px; font-size:0.85rem;">
+                  <i class="fa-solid fa-lock"></i> शिक्षक पोर्टल
+                </button>
+              </div>
+            </div>
+
+            <div class="teacher-quote-box">
+              "नवोदय प्रवेश परीक्षा में सफलता केवल सही रणनीति, निरंतर अभ्यास और लगन से मिलती है। नवोदय ट्यूशन क्लास के प्रत्येक विद्यार्थी का चयन सुनिश्चित करना और उन्हें गणित व मानसिक योग्यता में पारंगत बनाना ही हमारा ध्येय है!"
+            </div>
+
+            <div class="teacher-achievements-row">
+              <div class="teacher-achieve-item">
+                <i class="fa-solid fa-calendar-check"></i> 15+ वर्ष का नवोदय कोचिंग अनुभव
+              </div>
+              <div class="teacher-achieve-item">
+                <i class="fa-solid fa-trophy"></i> 350+ छात्र नवोदय विद्यालयों में चयनित
+              </div>
+              <div class="teacher-achieve-item">
+                <i class="fa-solid fa-brain"></i> मानसिक योग्यता 100% शॉर्टकट ट्रिक्स
+              </div>
+              <div class="teacher-achieve-item">
+                <i class="fa-solid fa-calculator"></i> वैदिक गणित व अंकगणित स्पीड मेथड्स
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Platform Features Grid -->
+    <section class="section-pad" style="background:#f1f5f9;">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-badge">नवोदय ट्यूशन सुविधाएं</span>
+          <h2>इस वेबसाइट पर छात्रों और शिक्षक के लिए क्या सुविधाएं हैं?</h2>
+          <p>नवोदय प्रवेश परीक्षा में सर्वोच्च अंक प्राप्त करने के लिए संपूर्ण डिजिटल शिक्षण प्रणाली।</p>
+        </div>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
+          
+          <div style="background:#fff; border-radius:14px; padding:24px; border:1px solid var(--border-color); box-shadow:var(--shadow-sm);">
+            <div style="width:48px; height:48px; border-radius:10px; background:#eff6ff; color:#2563eb; display:flex; align-items:center; justify-content:center; font-size:1.4rem; margin-bottom:14px;">
+              <i class="fa-solid fa-clipboard-check"></i>
+            </div>
+            <h3 style="font-size:1.15rem; margin-bottom:8px;">1. शिक्षक से सीधा गृहकार्य (Homework)</h3>
+            <p style="font-size:0.88rem; color:#64748b; line-height:1.5;">चंदर प्रकाश सर द्वारा दिए गए मानसिक योग्यता, अंकगणित और भाषा के प्रश्न तुरंत प्राप्त करें और नियत तिथि से पहले हल करें।</p>
+          </div>
+
+          <div style="background:#fff; border-radius:14px; padding:24px; border:1px solid var(--border-color); box-shadow:var(--shadow-sm);">
+            <div style="width:48px; height:48px; border-radius:10px; background:#ecfdf5; color:#059669; display:flex; align-items:center; justify-content:center; font-size:1.4rem; margin-bottom:14px;">
+              <i class="fa-solid fa-cloud-arrow-up"></i>
+            </div>
+            <h3 style="font-size:1.15rem; margin-bottom:8px;">2. ऑनलाइन होमवर्क सबमिशन</h3>
+            <p style="font-size:0.88rem; color:#64748b; line-height:1.5;">छात्र अपनी कॉपी या उत्तर पुस्तिका का फोटो सीधे वेबसाइट पर अपलोड कर सकते हैं या उत्तर लिखकर शिक्षक को भेज सकते हैं।</p>
+          </div>
+
+          <div style="background:#fff; border-radius:14px; padding:24px; border:1px solid var(--border-color); box-shadow:var(--shadow-sm);">
+            <div style="width:48px; height:48px; border-radius:10px; background:#fffbeb; color:#d97706; display:flex; align-items:center; justify-content:center; font-size:1.4rem; margin-bottom:14px;">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <h3 style="font-size:1.15rem; margin-bottom:8px;">3. शिक्षक द्वारा कॉपी जांच व अंक</h3>
+            <p style="font-size:0.88rem; color:#64748b; line-height:1.5;">चंदर प्रकाश सर स्वयं प्रत्येक छात्र के हल की जांच करते हैं, अंक देते हैं और सुधारात्मक मार्गदर्शन प्रदान करते हैं।</p>
+          </div>
+
+          <div style="background:#fff; border-radius:14px; padding:24px; border:1px solid var(--border-color); box-shadow:var(--shadow-sm);">
+            <div style="width:48px; height:48px; border-radius:10px; background:#fef2f2; color:#dc2626; display:flex; align-items:center; justify-content:center; font-size:1.4rem; margin-bottom:14px;">
+              <i class="fa-solid fa-file-pdf"></i>
+            </div>
+            <h3 style="font-size:1.15rem; margin-bottom:8px;">4. ट्रिक्स, नोट्स व मॉडल पेपर्स</h3>
+            <p style="font-size:0.88rem; color:#64748b; line-height:1.5;">नवोदय बस्टर स्पेशल 10 अध्याय मानसिक योग्यता शीट, अंकगणित सूत्र संग्रह और 80 प्रश्नों वाले मॉडल पेपर्स डाउनलोड करें।</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================================================================
+       TAB 2: STUDENT PORTAL (छात्र पोर्टल - "Data Come From Teacher")
+       ==================================================================== -->
+  <section class="tab-content section-pad" id="tab-student-portal">
+    <div class="container">
+      
+      <!-- When NOT logged in: Prompt Box -->
+      <div id="studentLoginPromptBox" style="display:none; max-width:550px; margin:40px auto; background:#fff; border:1px solid var(--border-color); border-radius:16px; padding:36px; text-align:center; box-shadow:var(--shadow-md);">
+        <div style="width:64px; height:64px; border-radius:50%; background:#eff6ff; color:#2563eb; display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 16px;">
+          <i class="fa-solid fa-user-lock"></i>
+        </div>
+        <h3 style="font-size:1.35rem; color:var(--primary); margin-bottom:8px;">छात्र लॉगिन आवश्यक है</h3>
+        <p style="font-size:0.9rem; color:#64748b; margin-bottom:24px;">
+          शिक्षक श्री चंदर प्रकाश सर द्वारा दिए गए गृहकार्य, नोटिस और अध्ययन सामग्री तक पहुँचने के लिए कृपया अपना नाम और फोन नंबर दर्ज करें।
+        </p>
+        <button class="btn-saffron" style="width:100%; justify-content:center; padding:12px;" onclick="NavodayaApp.promptStudentLogin()">
+          <i class="fa-solid fa-right-to-bracket"></i> अभी नाम व मोबाइल नंबर से लॉगिन करें
+        </button>
+      </div>
+
+      <!-- When Logged In: Main Content Area -->
+      <div id="studentPortalMainContent">
+        
+        <!-- Personalized Student Dashboard Banner -->
+        <div class="student-portal-banner">
+          <div class="student-banner-grid">
+            <div>
+              <span style="background:#f59e0b; color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:12px; text-transform:uppercase;">
+                🎓 छात्र अध्ययन कक्ष (Student Portal)
+              </span>
+              <h2 class="student-banner-title">
+                नमस्ते, <span id="studentPortalWelcomeName">प्रिय विद्यार्थी</span>!
+              </h2>
+              <div class="student-banner-meta">
+                <span id="studentPortalWelcomeId"><i class="fa-solid fa-id-card"></i> ID: NVT-STUDENT</span>
+                <span id="studentPortalWelcomePhone"><i class="fa-solid fa-phone"></i> फोन: -</span>
+                <span id="studentPortalWelcomeBatch"><i class="fa-solid fa-graduation-cap"></i> नवोदय ट्यूशन बैच</span>
+                <span><i class="fa-solid fa-chalkboard-user"></i> शिक्षक: <strong>श्री चंदर प्रकाश सर</strong></span>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button class="btn-saffron" onclick="NavodayaHomework.openQuickSubmitModal()">
+                <i class="fa-solid fa-paper-plane"></i> बाकी गृहकार्य सबमिट करें
+              </button>
+              <button class="btn-primary" style="background:#059669; border:1px solid #10b981;" onclick="NavodayaHomework.openSubmitHomeworkModal('DIRECT')">
+                <i class="fa-solid fa-plus-circle"></i> सीधा / अतिरिक्त होमवर्क भेजें
+              </button>
+              <button class="btn-primary" style="background:rgba(255,255,255,0.2); border:1px solid rgba(255,255,255,0.4);" data-nav-target="notes">
+                <i class="fa-solid fa-book"></i> स्टडी नोट्स
+              </button>
+            </div>
+          </div>
+
+          <!-- Stats Cards Grid -->
+          <div class="student-portal-stats-grid">
+            <div class="portal-stat-card">
+              <div class="portal-stat-icon" style="color:#2563eb;">
+                <i class="fa-solid fa-book-open"></i>
+              </div>
+              <div class="portal-stat-info">
+                <h5>कुल गृहकार्य (Assigned)</h5>
+                <h3 class="stat-total-homework">0</h3>
+              </div>
+            </div>
+
+            <div class="portal-stat-card">
+              <div class="portal-stat-icon" style="color:#10b981;">
+                <i class="fa-solid fa-circle-check"></i>
+              </div>
+              <div class="portal-stat-info">
+                <h5>मेरे सबमिशन (Submitted)</h5>
+                <h3 class="stat-my-submissions">0</h3>
+              </div>
+            </div>
+
+            <div class="portal-stat-card">
+              <div class="portal-stat-icon" style="color:#ef4444;">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="portal-stat-info">
+                <h5>बाकी गृहकार्य (Pending)</h5>
+                <h3 class="stat-my-pending">0</h3>
+              </div>
+            </div>
+
+            <div class="portal-stat-card">
+              <div class="portal-stat-icon" style="color:#f59e0b;">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <div class="portal-stat-info">
+                <h5>औसत स्कोर (My Score)</h5>
+                <h3 class="stat-my-score">100%</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 1: Teacher's Urgent Notices / Feed -->
+        <div style="margin-bottom:34px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+            <h3 style="font-size:1.3rem; color:var(--primary); display:flex; align-items:center; gap:10px;">
+              <i class="fa-solid fa-bullhorn" style="color:var(--saffron-dark);"></i> 
+              शिक्षक चंदर प्रकाश सर की ताजा सूचनाएं (Teacher Notices)
+            </h3>
+            <span style="font-size:0.82rem; color:#64748b;">लाइव अपडेट्स</span>
+          </div>
+
+          <div id="teacherNoticesFeedContainer">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Section 2: Homework from Teacher Chander Prakash -->
+        <div>
+          <div class="section-head" style="text-align:left; margin-bottom:20px;">
+            <span class="section-badge">दैनिक अभ्यास व मूल्यांकन</span>
+            <h2>शिक्षक श्री चंदर प्रकाश सर द्वारा दिया गया गृहकार्य (Homework)</h2>
+            <p>नीचे दिए गए गृहकार्य को हल करें और 'गृहकार्य सबमिट करें' बटन पर क्लिक करके अपनी कॉपी का फोटो या उत्तर भेजें।</p>
+          </div>
+
+          <!-- Controls Bar -->
+          <div class="controls-bar" style="margin-bottom:20px;">
+            <div class="filter-pills">
+              <button class="pill-btn hw-status-tab active" data-filter="all">सभी गृहकार्य (All)</button>
+              <button class="pill-btn hw-status-tab" data-filter="pending">🟡 जमा करना बाकी (Pending)</button>
+              <button class="pill-btn hw-status-tab" data-filter="submitted">🔵 सबमिट किया गया (Under Review)</button>
+              <button class="pill-btn hw-status-tab" data-filter="graded">🟢 जाँचा गया (Graded) ⭐</button>
+            </div>
+
+            <div class="filter-pills" style="margin-left:auto;">
+              <button class="pill-btn hw-subject-pill active" data-subject="all">सभी विषय</button>
+              <button class="pill-btn hw-subject-pill" data-subject="मानसिक योग्यता">मानसिक योग्यता</button>
+              <button class="pill-btn hw-subject-pill" data-subject="अंकगणित">अंकगणित</button>
+              <button class="pill-btn hw-subject-pill" data-subject="भाषा">भाषा</button>
+            </div>
+          </div>
+
+          <!-- Cards Grid -->
+          <div class="homework-grid" id="studentHomeworkCardsContainer">
+            <!-- Rendered by NavodayaHomework.renderStudentHomeworkList() -->
+          </div>
+
+          <!-- Extra / Direct Homework Sent by Student -->
+          <div id="studentDirectSubsSection" style="display:none; margin-top:32px;">
+            <h3 style="font-size:1.15rem; color:var(--primary); margin-bottom:12px;">
+              <i class="fa-solid fa-paper-plane" style="color:#059669;"></i> मेरे द्वारा सीधा भेजा गया / अतिरिक्त गृहकार्य
+            </h3>
+            <div id="studentDirectSubsContainer" class="direct-subs-list"></div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       TAB 3: HOMEWORK HUB (गृहकार्य हब)
+       ==================================================================== -->
+  <section class="tab-content section-pad" id="tab-homework">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-badge">नियमित अभ्यास केंद्र</span>
+        <h2>नवोदय ट्यूशन गृहकार्य केंद्र (Homework Hub)</h2>
+        <p>शिक्षक श्री चंदर प्रकाश सर द्वारा निर्धारित समस्त अभ्यास प्रश्न पत्र, हल निर्देश एवं सबमिशन लिंक।</p>
+      </div>
+
+      <div class="homework-grid" id="publicHomeworkCardsContainer">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       TAB 4: TEACHER PORTAL (शिक्षक पोर्टल - श्री चंदर प्रकाश सर)
+       ==================================================================== -->
+  <section class="tab-content section-pad" id="tab-teacher-portal">
+    <div class="container">
+      
+      <!-- Lock Screen for Teacher Access -->
+      <div id="adminLockScreen" style="max-width:520px; margin:40px auto; background:#fff; border:1px solid var(--border-color); border-radius:18px; padding:36px; text-align:center; box-shadow:var(--shadow-md);">
+        <div style="width:96px; height:96px; border-radius:50%; overflow:hidden; border:3px solid var(--saffron); box-shadow:0 6px 18px rgba(15,43,92,0.18); margin:0 auto 16px;">
+          <img src="images/chander-prakash.jpg" alt="श्री चंदर प्रकाश सर" class="teacher-photo-circle">
+        </div>
+        
+        <h3 style="font-size:1.4rem; color:var(--primary); margin-bottom:8px;">शिक्षक नियंत्रण कक्ष (Teacher Only)</h3>
+        <p style="font-size:0.9rem; color:#64748b; margin-bottom:20px;">
+          यह पोर्टल <strong>केवल शिक्षक श्री चंदर प्रकाश सर</strong> के लिए सुरक्षित है। इसे खोलने के लिए कृपया अपना गोपनीय पिनकोड दर्ज करें।
+        </p>
+
+        <form id="adminPinLoginForm">
+          <div class="form-group" style="text-align:left;">
+            <label class="form-label"><i class="fa-solid fa-lock"></i> शिक्षक पिनकोड (PIN Code)</label>
+            <input type="password" id="adminPinInput" class="input-control" placeholder="पिनकोड दर्ज करें" inputmode="numeric" autocomplete="off" required style="text-align:center; font-size:1.4rem; letter-spacing:8px;">
+            <div id="adminPinError" class="field-error-text"></div>
+          </div>
+          
+          <button type="submit" class="btn-saffron" style="width:100%; justify-content:center; padding:13px; font-size:1rem;">
+            <i class="fa-solid fa-unlock"></i> शिक्षक पोर्टल खोलें
+          </button>
+        </form>
+      </div>
+
+      <!-- Unlocked Teacher Dashboard -->
+      <div id="adminDashboardContent" style="display:none;">
+        
+        <div class="admin-card">
+          
+          <!-- Header Bar -->
+          <div class="admin-header-bar">
+            <div class="admin-title-area">
+              <h3><i class="fa-solid fa-chalkboard-user" style="color:var(--saffron-dark);"></i> शिक्षक नियंत्रण कक्ष — श्री चंदर प्रकाश सर</h3>
+              <p style="font-size:0.88rem; color:#64748b;">
+                नवोदय ट्यूशन क्लासेज: पंजीकृत छात्र, गृहकार्य सबमिशन जांच व अंक, और नई सूचनाएं।
+              </p>
+            </div>
+
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button class="btn-saffron" onclick="document.getElementById('createHomeworkModal').classList.add('active')">
+                <i class="fa-solid fa-plus-circle"></i> नया गृहकार्य बनाएं
+              </button>
+              <button class="btn-primary" id="btnExportStudentsCsv">
+                <i class="fa-solid fa-file-csv"></i> CSV डाउनलोड करें
+              </button>
+              <button class="btn-primary" style="background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;" onclick="NavodayaAdmin.lockPanel()">
+                <i class="fa-solid fa-lock"></i> पैनल लॉक करें
+              </button>
+            </div>
+          </div>
+
+          <!-- Overview Stats -->
+          <div class="admin-stats-grid">
+            <div class="admin-stat-card">
+              <div class="admin-stat-icon" style="background:#eff6ff; color:#2563eb;">
+                <i class="fa-solid fa-users"></i>
+              </div>
+              <div class="admin-stat-info">
+                <h5>पंजीकृत छात्र (Registered)</h5>
+                <h3 class="admin-metric-students">0</h3>
+              </div>
+            </div>
+
+            <div class="admin-stat-card">
+              <div class="admin-stat-icon" style="background:#ecfdf5; color:#16a34a;">
+                <i class="fa-solid fa-clipboard-check"></i>
+              </div>
+              <div class="admin-stat-info">
+                <h5>कुल छात्र सबमिशन</h5>
+                <h3 class="stat-count-submissions">0</h3>
+              </div>
+            </div>
+
+            <div class="admin-stat-card">
+              <div class="admin-stat-icon" style="background:#fef2f2; color:#dc2626;">
+                <i class="fa-solid fa-book-open"></i>
+              </div>
+              <div class="admin-stat-info">
+                <h5>सक्रिय गृहकार्य (Homework)</h5>
+                <h3 class="stat-count-homework">0</h3>
+              </div>
+            </div>
+
+            <div class="admin-stat-card">
+              <div class="admin-stat-icon" style="background:#fffbeb; color:#d97706;">
+                <i class="fa-solid fa-file-pdf"></i>
+              </div>
+              <div class="admin-stat-info">
+                <h5>स्टडी नोट्स व ट्रिक्स</h5>
+                <h3 class="admin-metric-notes">0</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- SECTION 1: MASTER STUDENT LIST (Teacher Visible Student Name & Phone No) -->
+          <div style="margin-bottom:36px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:14px;">
+              <h4 style="font-size:1.2rem; color:var(--primary); display:flex; align-items:center; gap:8px;">
+                <i class="fa-solid fa-address-book" style="color:var(--saffron-dark);"></i> 
+                सभी पंजीकृत छात्रों की सूची (Teacher Visible Student List & Contacts)
+              </h4>
+              <div class="search-box" style="max-width:280px;">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="adminStudentSearch" placeholder="छात्र का नाम या फोन खोजें...">
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>छात्र का नाम (Student Name)</th>
+                    <th>मोबाइल नंबर (Phone)</th>
+                    <th>कक्षा / बैच</th>
+                    <th>होमवर्क स्थिति</th>
+                    <th>अंतिम सक्रिय</th>
+                    <th>कार्रवाई</th>
+                  </tr>
+                </thead>
+                <tbody id="teacherStudentsMasterTableBody">
+                  <!-- Rendered by NavodayaHomework.renderTeacherStudentsList() -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- SECTION 2: STUDENT HOMEWORK SUBMISSIONS REVIEW & GRADING -->
+          <div id="teacherSubmissionsSection" style="margin-bottom:36px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:14px;">
+              <h4 style="font-size:1.2rem; color:var(--primary); display:flex; align-items:center; gap:8px;">
+                <i class="fa-solid fa-clipboard-check" style="color:#059669;"></i> 
+                छात्रों के गृहकार्य सबमिशन की जांच व अंक (Submissions Review & Grading)
+              </h4>
+              <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+                <span id="teacherHwFilterChip" class="active-filter-chip" style="display:none;"></span>
+                <select id="teacherSubmissionsFilter" class="input-control" style="width:auto; padding:6px 12px; font-size:0.85rem;">
+                  <option value="all">सभी सबमिशन (All)</option>
+                  <option value="pending">जांच बाकी (Pending Review)</option>
+                  <option value="graded">जाँचे जा चुके (Graded)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>छात्र का नाम (Name)</th>
+                    <th>फोन व WhatsApp</th>
+                    <th>गृहकार्य शीर्षक व समय</th>
+                    <th>संलग्न कॉपी/फोटो</th>
+                    <th>स्थिति (Status)</th>
+                    <th>जांचें व अंक दें</th>
+                  </tr>
+                </thead>
+                <tbody id="teacherSubmissionsTableBody">
+                  <!-- Rendered by NavodayaHomework.renderTeacherSubmissionsTable() -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- SECTION 3: ASSIGNED HOMEWORK MANAGEMENT TABLE -->
+          <div style="margin-bottom:36px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+              <h4 style="font-size:1.2rem; color:var(--primary); display:flex; align-items:center; gap:8px;">
+                <i class="fa-solid fa-book-open" style="color:#2563eb;"></i> 
+                सक्रिय गृहकार्य सूची (Active Homework List)
+              </h4>
+              <button class="btn-saffron" style="padding:6px 14px; font-size:0.85rem;" onclick="document.getElementById('createHomeworkModal').classList.add('active')">
+                <i class="fa-solid fa-plus"></i> नया गृहकार्य जोड़ें
+              </button>
+            </div>
+
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>गृहकार्य शीर्षक</th>
+                    <th>विषय</th>
+                    <th>पूर्णांक</th>
+                    <th>प्राप्त हल</th>
+                    <th>कार्रवाई</th>
+                  </tr>
+                </thead>
+                <tbody id="teacherHomeworkTableBody">
+                  <!-- Rendered by NavodayaHomework.renderTeacherHomeworkTable() -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- SECTION 4: POST OFFICIAL NOTICE & MANAGE SETTINGS -->
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:30px;">
+            
+            <!-- Post Teacher Notice -->
+            <div style="background:#f8fafc; border:1px solid var(--border-color); border-radius:14px; padding:20px;">
+              <h4 style="font-size:1.05rem; margin-bottom:10px; display:flex; align-items:center; gap:8px;">
+                <i class="fa-solid fa-bullhorn" style="color:var(--saffron-dark);"></i> शिक्षक आधिकारिक सूचना प्रसारित करें (Post Notice)
+              </h4>
+              <p style="font-size:0.82rem; color:#64748b; margin-bottom:14px;">
+                यह सूचना वेबसाइट के शीर्ष टिकर, छात्र पोर्टल और चैट में तुरंत दिखाई देगी।
+              </p>
+
+              <form id="teacherCreateNoticeForm">
+                <div class="form-group">
+                  <input type="text" id="newNoticeTitle" class="input-control" placeholder="सूचना का शीर्षक (उदा: रविवार 10:00 AM फुल टेस्ट)" required>
+                </div>
+                <div class="form-group">
+                  <select id="newNoticeType" class="input-control">
+                    <option value="notice">सामान्य सूचना (Notice)</option>
+                    <option value="exam">परीक्षा सूचना (Exam Alert)</option>
+                    <option value="class">लाइव क्लास (Live Class)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <textarea id="newNoticeContent" rows="3" class="input-control" placeholder="विस्तृत सूचना यहाँ लिखें..." required></textarea>
+                </div>
+                <button type="submit" class="btn-saffron" style="padding:9px 16px; font-size:0.88rem;">
+                  <i class="fa-solid fa-paper-plane"></i> अभी सूचना प्रसारित करें
+                </button>
+              </form>
+            </div>
+
+            <!-- Teacher PIN & Security + Active Notices Manager -->
+            <div style="background:#f8fafc; border:1px solid var(--border-color); border-radius:14px; padding:20px; display:flex; flex-direction:column; gap:18px;">
+              <div>
+                <h4 style="font-size:1.05rem; margin-bottom:10px; display:flex; align-items:center; gap:8px;">
+                  <i class="fa-solid fa-key" style="color:var(--primary);"></i> शिक्षक पिनकोड बदलें (Change PIN)
+                </h4>
+                <p style="font-size:0.82rem; color:#64748b; margin-bottom:12px;">
+                  अपना पुराना पिनकोड डालकर नया पिनकोड सुरक्षित करें। बदलने के बाद केवल नया पिनकोड ही काम करेगा।
+                </p>
+
+                <form id="adminChangePinForm">
+                  <div class="input-with-icon" style="margin-bottom:8px;">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <input type="password" id="adminCurrentPinInput" class="input-control" placeholder="वर्तमान पिनकोड (Current PIN)" required>
+                  </div>
+                  <div class="input-with-icon" style="margin-bottom:8px;">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="adminNewPinInput" class="input-control" placeholder="नया पिनकोड (कम से कम 4 अंक/अक्षर)" required>
+                  </div>
+                  <div class="input-with-icon" style="margin-bottom:8px;">
+                    <i class="fa-solid fa-check-double"></i>
+                    <input type="password" id="adminConfirmPinInput" class="input-control" placeholder="नया पिनकोड दोबारा लिखें (Confirm PIN)" required>
+                  </div>
+                  <div id="adminChangePinError" class="field-error-text" style="margin-bottom:8px;"></div>
+                  <button type="submit" class="btn-primary" style="padding:9px 16px; font-size:0.88rem;">
+                    <i class="fa-solid fa-save"></i> नया पिनकोड सुरक्षित करें
+                  </button>
+                </form>
+              </div>
+
+              <div style="border-top:1px dashed #cbd5e1; padding-top:14px;">
+                <h4 style="font-size:0.98rem; margin-bottom:8px; display:flex; align-items:center; gap:8px;">
+                  <i class="fa-solid fa-list" style="color:var(--saffron-dark);"></i> प्रकाशित सूचनाएं प्रबंधित करें
+                </h4>
+                <div id="teacherNoticesManageList" class="teacher-notices-manage"></div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       TAB 5: NOTES & STUDY MATERIALS / PDF HUB
+       ==================================================================== -->
+  <section class="tab-content section-pad" id="tab-notes">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-badge">निशुल्क अध्ययन सामग्री</span>
+        <h2>नवोदय नोट्स, ट्रिक्स व PDF लाइब्रेरी</h2>
+        <p>चंदर प्रकाश सर द्वारा संकलित मानसिक योग्यता, अंकगणित शॉर्टकट ट्रिक्स और पिछले वर्षों के हल प्रश्न पत्र।</p>
+      </div>
+
+      <!-- Notes Top Actions Bar -->
+      <div class="notes-topbar">
+        <div class="search-box" style="max-width:320px;">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="notesSearchInput" placeholder="नोट्स या विषय खोजें...">
+        </div>
+
+        <div class="filter-pills">
+          <button class="pill-btn note-filter-pill active" data-filter="all">सभी (All)</button>
+          <button class="pill-btn note-filter-pill" data-filter="Navodaya Buster Special" style="border:1.5px solid #f59e0b; color:#b45309; font-weight:700;"><i class="fa-solid fa-crown"></i> नवोदय बस्टर स्पेशल</button>
+          <button class="pill-btn note-filter-pill" data-filter="मानसिक योग्यता">मानसिक योग्यता</button>
+          <button class="pill-btn note-filter-pill" data-filter="अंकगणित">अंकगणित</button>
+          <button class="pill-btn note-filter-pill" data-filter="मॉडल पेपर">मॉडल पेपर</button>
+        </div>
+
+        <button class="btn-saffron" onclick="document.getElementById('addNoteModal').classList.add('active')">
+          <i class="fa-solid fa-plus-circle"></i> नया नोट्स जोड़ें
+        </button>
+      </div>
+
+      <!-- Notes Grid -->
+      <div class="notes-grid" id="notesGridContainer">
+        <!-- Rendered by NavodayaNotes.renderNotes() -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       TAB 6: STUDENT DIRECTORY (पंजीकृत नवोदय छात्र सूची)
+       ==================================================================== -->
+  <section class="tab-content section-pad" id="tab-students">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-badge">ट्यूशन समुदाय डायरेक्टरी</span>
+        <h2>पंजीकृत नवोदय छात्र सूची (All Students Logged)</h2>
+        <p>नाम और फोन नंबर से जुड़े सभी सहपाठियों की सूची, गृहकार्य रिकॉर्ड और 1-क्लिक व्हाट्सएप संपर्क।</p>
+      </div>
+
+      <!-- Controls & Search -->
+      <div class="controls-bar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="studentSearchInput" placeholder="छात्र का नाम, फोन नंबर या कक्षा से खोजें...">
+        </div>
+
+        <div class="filter-pills">
+          <button class="pill-btn house-filter-pill active" data-house="all">सभी छात्र (All)</button>
+          <button class="pill-btn house-filter-pill" data-house="aravali">🔵 अरावली</button>
+          <button class="pill-btn house-filter-pill" data-house="nilgiri">🟢 नीलगिरि</button>
+          <button class="pill-btn house-filter-pill" data-house="shivalik">🔴 शिवालिक</button>
+          <button class="pill-btn house-filter-pill" data-house="udaygiri">🟡 उदयगिरि</button>
+        </div>
+      </div>
+
+      <!-- Students Grid Container -->
+      <div class="student-grid" id="studentsGridContainer">
+        <!-- Rendered by NavodayaApp.renderStudentsList() -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       TAB 7: LIVE GROUP CHAT (डाउट चौपाल)
+       ==================================================================== -->
+  <section class="tab-content section-pad" id="tab-chat">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-badge"><i class="fa-solid fa-circle-dot" style="color:#22c55e;"></i> नवोदय लाइव चौपाल</span>
+        <h2>नवोदय ग्रुप चैट व डाउट समाधान</h2>
+        <p>छात्र और शिक्षक श्री चंदर प्रकाश सर आपस में सीधे प्रश्न और शंका समाधान कर सकते हैं।</p>
+      </div>
+
+      <div class="chat-container">
+        
+        <!-- Chat Channels Sidebar -->
+        <aside class="chat-sidebar">
+          <div class="chat-sidebar-header">
+            <h3><i class="fa-solid fa-comments"></i> चर्चा कक्ष (Rooms)</h3>
+          </div>
+
+          <div class="chat-channels-list">
+            <div class="channel-item active" data-channel="all">
+              <span class="channel-name"><i class="fa-solid fa-earth-americas"></i> #आम-चर्चा (General)</span>
+              <i class="fa-solid fa-chevron-right" style="font-size:0.75rem;"></i>
+            </div>
+            <div class="channel-item" data-channel="study">
+              <span class="channel-name"><i class="fa-solid fa-book"></i> #पढ़ाई-और-डाउट्स (Study)</span>
+              <i class="fa-solid fa-chevron-right" style="font-size:0.75rem;"></i>
+            </div>
+            <div class="channel-item" data-channel="memories">
+              <span class="channel-name"><i class="fa-solid fa-calculator"></i> #गणित-शॉर्टकट (Maths)</span>
+              <i class="fa-solid fa-chevron-right" style="font-size:0.75rem;"></i>
+            </div>
+          </div>
+
+          <div class="online-users-box">
+            <h5>
+              <span>सक्रिय सदस्य</span>
+              <span class="online-dot"></span>
+            </h5>
+            <div id="chatOnlineCount" style="font-size:0.85rem; color:#15803d; font-weight:700;">
+              28 छात्र व शिक्षक ऑनलाइन
+            </div>
+          </div>
+        </aside>
+
+        <!-- Chat Messages Area -->
+        <div class="chat-main">
+          
+          <div class="chat-header">
+            <div class="chat-room-info">
+              <div style="width:36px; height:36px; border-radius:50%; background:#eff6ff; color:var(--primary); display:flex; align-items:center; justify-content:center;">
+                <i class="fa-solid fa-hashtag"></i>
+              </div>
+              <div>
+                <h4 id="chatCurrentChannelTitle">#आम-चर्चा (General)</h4>
+                <span><i class="fa-solid fa-circle" style="font-size:0.5rem; color:#22c55e;"></i> चैट, फोटो डाउट व वीडियो कॉल सक्रिय</span>
+              </div>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn-video-call-pill" onclick="NavodayaChat.openVideoCallModal()">
+                <i class="fa-solid fa-video"></i> वीडियो कॉल
+              </button>
+              <a href="https://wa.me/918239092704?text=नमस्ते%20चंदर%20प्रकाश%20सर,%20मुझे%20नवोदय%20क्लास%20में%20एक%20डाउट%20है।" target="_blank" rel="noopener noreferrer" class="btn-wa-pill">
+                <i class="fa-brands fa-whatsapp"></i> सर (8239092704)
+              </a>
+            </div>
+          </div>
+
+          <!-- Messages Stream -->
+          <div class="chat-messages-area" id="chatMessagesContainer">
+            <!-- Rendered by JS -->
+          </div>
+
+          <!-- Pending Doubt Photo Preview Bar -->
+          <div id="chatPhotoPreviewBar" class="chat-photo-preview-bar" style="display:none;">
+            <img id="chatPhotoPreviewThumb" src="" alt="Doubt Preview">
+            <div style="flex:1;">
+              <strong style="font-size:0.84rem; color:#0f2b5c;">डाउट फोटो भेजने के लिए तैयार</strong>
+              <div style="font-size:0.74rem; color:#64748b;">साथ में कोई प्रश्न लिखना चाहें तो लिखें और Send दबाएं</div>
+            </div>
+            <button type="button" onclick="NavodayaChat.clearPendingPhoto()" style="background:#fef2f2; color:#dc2626; padding:6px 10px; border-radius:8px; font-weight:700;">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <!-- Chat Input with Camera & Gallery Doubt Photo Buttons -->
+          <div class="chat-input-bar">
+            <div class="chat-attach-btns">
+              <label class="chat-media-btn" title="कैमरा से डाउट फोटो लें">
+                <i class="fa-solid fa-camera"></i>
+                <input type="file" id="chatCameraInput" accept="image/*" capture="environment" hidden>
+              </label>
+              <label class="chat-media-btn gallery" title="गैलरी से डाउट फोटो चुनें">
+                <i class="fa-solid fa-image"></i>
+                <input type="file" id="chatGalleryInput" accept="image/*" hidden>
+              </label>
+            </div>
+
+            <input type="text" id="chatMessageInput" class="chat-input-field" placeholder="अपना डाउट लिखें या फोटो भेजें...">
+
+            <button id="btnSendChatMessage" class="btn-send" title="संदेश / डाउट भेजें">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       MODAL 1: STUDENT HOMEWORK SUBMISSION MODAL
+       ==================================================================== -->
+  <div class="modal-overlay" id="submitHomeworkModal">
+    <div class="modal-card" style="max-width:680px;">
+      <div class="modal-header">
+        <div>
+          <span style="font-size:0.75rem; background:#eff6ff; color:#2563eb; font-weight:700; padding:2px 8px; border-radius:6px;" id="modalHwSubjectBadge">मानसिक योग्यता</span>
+          <h3 id="modalHwTitleHeader" style="margin-top:4px;">गृहकार्य सबमिशन</h3>
+        </div>
+        <button class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-body">
+        
+        <!-- Assignment Details Box (hidden when DIRECT extra homework) -->
+        <div id="modalAssignedHwInfoBox" style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px; margin-bottom:16px;">
+          <div style="display:flex; justify-content:space-between; font-size:0.85rem; color:#64748b; margin-bottom:8px; flex-wrap:wrap; gap:8px;">
+            <span><i class="fa-solid fa-hourglass-end" style="color:#ef4444;"></i> अंतिम तिथि: <strong id="modalHwDueDate">-</strong></span>
+            <span><i class="fa-solid fa-medal" style="color:#10b981;"></i> पूर्णांक: <strong id="modalHwMaxMarks">20 अंक</strong></span>
+          </div>
+          <div id="modalHwQuestionPhotoWrap" style="display:none; text-align:center; margin:10px 0;"></div>
+          <div style="font-size:0.85rem; color:#334155; line-height:1.5; max-height:130px; overflow-y:auto; white-space:pre-wrap;" id="modalHwQuestionsText"></div>
+        </div>
+
+        <!-- Question Link Attempt Section (shown automatically if teacher gave a link) -->
+        <div id="modalLinkAttemptSection" style="display:none; background:#eff6ff; border:1.5px solid #93c5fd; border-radius:12px; padding:14px; margin-bottom:16px;">
+          <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
+            <div>
+              <strong style="font-size:0.9rem; color:#1e3a8a; display:block;"><i class="fa-solid fa-link"></i> शिक्षक द्वारा दिया गया प्रश्न लिंक</strong>
+              <span id="modalLinkAttemptStatus" style="font-size:0.78rem; color:#475569;">पहले लिंक खोलें और प्रश्न हल करें</span>
+            </div>
+            <a id="modalOpenQuestionLinkBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding:8px 14px; font-size:0.85rem; background:#2563eb;">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> प्रश्न लिंक खोलें
+            </a>
+          </div>
+
+          <!-- Auto-grading Answer Key inputs (shown when teacher supplied answer key) -->
+          <div id="modalLinkAnswerKeyInputs" style="display:none; background:#ffffff; border:1px solid #a7f3d0; border-radius:10px; padding:12px;"></div>
+
+          <!-- Manual Link Score / Attempt Confirmation (shown when no answer key) -->
+          <div id="modalLinkManualScoreWrap" style="display:none; background:#ffffff; border:1px solid #bfdbfe; border-radius:10px; padding:12px;">
+            <label style="display:flex; align-items:center; gap:8px; font-size:0.86rem; font-weight:600; color:#1e3a8a; margin-bottom:10px; cursor:pointer;">
+              <input type="checkbox" id="modalLinkDoneCheckbox" style="width:18px; height:18px;">
+              मैंने ऊपर दिए गए लिंक के सभी प्रश्न हल कर लिए हैं
+            </label>
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label" style="font-size:0.82rem;">यदि लिंक में आपके अंक (Score) दिखे तो लिखें — कुल <span id="modalLinkMaxMarksLabel">20</span> अंक (वैकल्पिक):</label>
+              <input type="number" id="modalLinkObtainedMarks" class="input-control" min="0" step="0.5" placeholder="उदा: 18 (खाली छोड़ने पर पूर्णता अंक मिलेंगे)">
+            </div>
+          </div>
+        </div>
+
+        <form id="studentSubmitHomeworkForm">
+          <input type="hidden" id="modalHwId" value="">
+
+          <!-- Extra / Direct Homework Fields (shown when homeworkId === 'DIRECT') -->
+          <div id="modalDirectHwFields" style="display:none; background:#eff6ff; border:1px solid #bfdbfe; border-radius:12px; padding:14px; margin-bottom:16px;">
+            <div class="form-row-2">
+              <div class="form-group" style="margin-bottom:0;">
+                <label class="form-label">गृहकार्य का शीर्षक <span class="req">*</span></label>
+                <input type="text" id="modalDirectHwTitle" class="input-control" placeholder="उदा: अध्याय 3 गणित अभ्यास कॉपी">
+              </div>
+              <div class="form-group" style="margin-bottom:0;">
+                <label class="form-label">विषय चुनें</label>
+                <select id="modalDirectHwSubject" class="input-control">
+                  <option value="मानसिक योग्यता (Mental Ability)">मानसिक योग्यता</option>
+                  <option value="अंकगणित (Arithmetic)">अंकगणित</option>
+                  <option value="भाषा परीक्षण (Language / Hindi)">भाषा परीक्षण</option>
+                  <option value="अन्य अभ्यास (Other)">अन्य अभ्यास</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label">छात्र का नाम (Student Name)</label>
+              <input type="text" id="modalStudentNameInput" class="input-control" readonly style="background:#f1f5f9;">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">फोन नंबर (Phone)</label>
+              <input type="text" id="modalStudentPhoneInput" class="input-control" readonly style="background:#f1f5f9;">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">लिखित हल / उत्तर लिखें (Type Solution / Answers)</label>
+            <textarea id="hwStudentAnswerText" rows="4" class="input-control" placeholder="प्रश्नों के उत्तर अथवा स्टेप्स यहाँ लिखें... (उदा: प्रश्न 1 = A, प्रश्न 2 = 8:20)"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">कॉपी / उत्तर का फोटो भेजें (कैमरा या गैलरी / PDF):</label>
+            <div class="media-picker-row">
+              <label class="media-picker-btn camera">
+                <i class="fa-solid fa-camera"></i> कैमरा से फोटो लें
+                <input type="file" id="hwNotebookCameraInput" accept="image/*" capture="environment" hidden>
+              </label>
+              <label class="media-picker-btn gallery">
+                <i class="fa-solid fa-image"></i> गैलरी / PDF चुनें
+                <input type="file" id="hwNotebookPhotoInput" accept="image/*,.pdf" hidden>
+              </label>
+            </div>
+            
+            <div id="hwPhotoPreviewContainer" style="display:none; margin-top:10px; text-align:center; background:#f8fafc; border:1px dashed #2563eb; border-radius:10px; padding:12px;">
+              <img id="hwNotebookPhotoPreview" src="" alt="Notebook Solution Preview" style="max-height:180px; border-radius:10px; border:1px solid #cbd5e1; object-fit:contain; display:none;">
+              <div id="hwPdfPreviewBadge" class="pdf-attachment-card" style="display:none; margin:0 auto;"></div>
+              <div style="display:flex; justify-content:center; align-items:center; gap:12px; margin-top:8px;">
+                <span style="font-size:0.78rem; color:#16a34a; font-weight:600;"><i class="fa-solid fa-circle-check"></i> फ़ाइल संलग्न हो गई है</span>
+                <button type="button" onclick="NavodayaHomework.removeSelectedFile()" style="background:#fef2f2; color:#dc2626; font-size:0.76rem; padding:3px 10px; border-radius:6px; font-weight:600;">हटाएं</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">शिक्षक के लिए टिप्पणी या शंका (Doubt / Note to Teacher)</label>
+            <input type="text" id="hwStudentNoteInput" class="input-control" placeholder="उदा: सर, प्रश्न 3 में थोड़ी शंका थी...">
+          </div>
+
+          <button type="submit" class="btn-saffron" style="width:100%; justify-content:center; padding:13px; font-size:1rem;">
+            <i class="fa-solid fa-paper-plane"></i> होमवर्क श्री चंदर प्रकाश सर को भेजें
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       MODAL 2: TEACHER GRADING MODAL (श्री चंदर प्रकाश सर द्वारा जांच)
+       ==================================================================== -->
+  <div class="modal-overlay" id="teacherGradeModal">
+    <div class="modal-card" style="max-width:680px;">
+      <div class="modal-header">
+        <div>
+          <span style="font-size:0.75rem; background:#ecfdf5; color:#059669; font-weight:700; padding:2px 8px; border-radius:6px;">शिक्षक मूल्यांकन कक्ष</span>
+          <h3 style="margin-top:4px;"><i class="fa-solid fa-pen-to-square"></i> छात्र होमवर्क जांच व अंक देना</h3>
+        </div>
+        <button class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-body">
+        
+        <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px; margin-bottom:20px;">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; font-size:0.85rem; margin-bottom:10px;">
+            <div>छात्र: <strong id="gradeModalStudentName">-</strong></div>
+            <div>फोन: <strong id="gradeModalStudentPhone">-</strong></div>
+            <div>गृहकार्य: <strong id="gradeModalHwTitle">-</strong></div>
+            <div>सबमिट समय: <strong id="gradeModalSubmittedAt">-</strong></div>
+          </div>
+
+          <div style="font-size:0.85rem; margin-top:12px; border-top:1px dashed #cbd5e1; padding-top:10px;">
+            <span style="font-weight:700; color:var(--primary);">छात्र का लिखित उत्तर:</span>
+            <pre id="gradeModalStudentAnswer" style="font-family:inherit; white-space:pre-wrap; background:#fff; padding:10px; border-radius:8px; margin-top:6px; font-size:0.85rem; max-height:120px; overflow-y:auto;"></pre>
+          </div>
+
+          <div id="gradeModalStudentNoteRow" style="display:none; font-size:0.84rem; margin-top:10px; background:#fffbeb; border:1px solid #fde68a; border-radius:8px; padding:8px 12px; color:#92400e;">
+            <strong>छात्र की टिप्पणी:</strong> <span id="gradeModalStudentNote"></span>
+          </div>
+
+          <div id="gradeModalPhotoContainer" style="display:none; margin-top:12px;">
+            <span style="font-weight:700; color:var(--primary);">संलग्न कॉपी की फोटो:</span>
+            <div style="margin-top:6px; text-align:center;">
+              <img id="gradeModalPhoto" src="" style="max-height:220px; border-radius:8px; border:1px solid #cbd5e1; object-fit:contain;" alt="Student Copy">
+            </div>
+          </div>
+        </div>
+
+        <form id="teacherGradeSubmissionForm">
+          <input type="hidden" id="gradeModalSubmissionId" value="">
+
+          <div class="form-group">
+            <label class="form-label">अंक प्रदान करें (Marks) — पूर्णांक: <span id="gradeModalMaxMarksLabel">20 अंक</span> <span class="req">*</span></label>
+            <input type="number" id="gradeModalMarksInput" class="input-control" min="0" max="100" required style="font-size:1.2rem; font-weight:700; color:#059669;">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">शिक्षक की टिप्पणी व मार्गदर्शन (Teacher Feedback) <span class="req">*</span></label>
+            <textarea id="gradeModalFeedbackInput" rows="3" class="input-control" placeholder="उदा: बहुत अच्छा प्रयास! लिखावट सुंदर है। प्रश्न 2 का हल बिल्कुल सही है। — चंदर प्रकाश सर" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-saffron" style="width:100%; justify-content:center; padding:13px; font-size:1rem;">
+            <i class="fa-solid fa-check-double"></i> जांच पूर्ण करें व अंक सुरक्षित करें
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       MODAL 3: TEACHER CREATE HOMEWORK MODAL (नया गृहकार्य बनाएं)
+       ==================================================================== -->
+  <div class="modal-overlay" id="createHomeworkModal">
+    <div class="modal-card" style="max-width:650px;">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-plus-circle" style="color:var(--saffron-dark);"></i> नया गृहकार्य जारी करें (Assign Homework)</h3>
+        <button class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <form id="teacherCreateHomeworkForm">
+          
+          <div class="form-group">
+            <label class="form-label">प्रश्न / गृहकार्य का शीर्षक <span class="req">*</span></label>
+            <input type="text" id="newHwTitle" class="input-control" placeholder="उदा: मानसिक योग्यता सेट 2 / आज का फोटो होमवर्क" required>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label">विषय (Subject) <span class="req">*</span></label>
+              <select id="newHwSubject" class="input-control" required>
+                <option value="मानसिक योग्यता (Mental Ability)">मानसिक योग्यता (Mental Ability)</option>
+                <option value="अंकगणित (Arithmetic)">अंकगणित (Arithmetic)</option>
+                <option value="भाषा परीक्षण (Language / Hindi)">भाषा परीक्षण (Language)</option>
+                <option value="मॉक टेस्ट (Full Practice Set)">मॉक टेस्ट (Full Mock Test)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">कुल अंक (Link / Total Marks) <span class="req">*</span></label>
+              <input type="number" id="newHwMaxMarks" class="input-control" value="20" min="1" max="200" required>
+            </div>
+          </div>
+
+          <!-- Phone-First Teacher Camera & Gallery Question Upload -->
+          <div class="form-group" style="background:#fffbeb; border:1px solid #fde68a; border-radius:12px; padding:12px;">
+            <label class="form-label" style="margin-bottom:8px;"><i class="fa-solid fa-camera" style="color:#d97706;"></i> फोन से प्रश्न का फोटो भेजें (Camera / Gallery):</label>
+            <div class="media-picker-row">
+              <label class="media-picker-btn camera">
+                <i class="fa-solid fa-camera"></i> कैमरा से फोटो खींचें
+                <input type="file" id="newHwCameraInput" accept="image/*" capture="environment" hidden>
+              </label>
+              <label class="media-picker-btn gallery">
+                <i class="fa-solid fa-image"></i> गैलरी / PDF चुनें
+                <input type="file" id="newHwGalleryInput" accept="image/*,.pdf" hidden>
+              </label>
+            </div>
+            <div id="newHwPhotoPreviewWrap" style="display:none; text-align:center; margin-top:10px;">
+              <img id="newHwPhotoPreview" src="" alt="Question Preview" style="max-height:170px; border-radius:8px; border:1px solid #cbd5e1; display:none;">
+              <div id="newHwPdfPreview" class="pdf-attachment-card" style="display:none;"></div>
+              <button type="button" onclick="NavodayaHomework.removeTeacherQuestionFile()" style="margin-top:6px; background:#fef2f2; color:#dc2626; padding:4px 12px; border-radius:6px; font-size:0.78rem; font-weight:700;">फोटो हटाएं</button>
+            </div>
+          </div>
+
+          <!-- Question Link & Optional Answer Key for Auto Marks -->
+          <div class="form-group" style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:12px; padding:12px;">
+            <label class="form-label"><i class="fa-solid fa-link" style="color:#2563eb;"></i> प्रश्न लिंक जोड़ें (Google Form / Quiz / YouTube / PDF Link)</label>
+            <input type="text" id="newHwQuestionLink" class="input-control" placeholder="उदा: https://forms.gle/... (वैकल्पिक)" style="margin-bottom:8px;">
+            <label class="form-label" style="font-size:0.8rem;"><i class="fa-solid fa-bolt" style="color:#059669;"></i> उत्तर कुंजी (वैकल्पिक — भरने पर छात्र को सबमिट करते ही ऑटो-अंक दिखेंगे!)</label>
+            <input type="text" id="newHwAnswerKey" class="input-control" placeholder="उदा: A, B, C, D  या  1:A, 2:B, 3:45">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">जमा करने की अंतिम तिथि (Due Date) <span class="req">*</span></label>
+            <input type="date" id="newHwDueDate" class="input-control" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">प्रश्न / निर्देश (वैकल्पिक यदि फोटो या लिंक जोड़ा है)</label>
+            <textarea id="newHwDescription" rows="3" class="input-control" placeholder="कोई अतिरिक्त निर्देश या प्रश्न यहाँ लिखें..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">संदर्भ नोट (वैकल्पिक)</label>
+            <input type="text" id="newHwRefNote" class="input-control" placeholder="उदा: कॉपी में साफ लिखकर फोटो भेजें।">
+          </div>
+
+          <button type="submit" class="btn-saffron" style="width:100%; justify-content:center; padding:13px; font-size:1rem;">
+            <i class="fa-solid fa-paper-plane"></i> सभी छात्रों को प्रश्न भेजें
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       MODAL 4: STUDENT LOGIN MODAL
+       ==================================================================== -->
+  <div class="modal-overlay" id="studentLoginModal">
+    <div class="modal-card" style="max-width:480px;">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-user-check" style="color:var(--saffron-dark);"></i> छात्र लॉगिन (Student Login)</h3>
+        <button class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <p style="font-size:0.88rem; color:#64748b; margin-bottom:18px;">
+          नवोदय ट्यूशन क्लासेज (शिक्षक: श्री चंदर प्रकाश सर) में लॉगिन होने हेतु अपना नाम और मोबाइल नंबर दर्ज करें:
+        </p>
+
+        <form id="modalStudentLoginForm">
+          <div class="form-group">
+            <label class="form-label">विद्यार्थी का नाम (Student Name) <span class="req">*</span></label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" id="modalLoginName" class="input-control" placeholder="उदा: राहुल कुमार वर्मा" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">मोबाइल नंबर (Phone Number - 10 अंक) <span class="req">*</span></label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-phone"></i>
+              <input type="tel" id="modalLoginPhone" class="input-control" placeholder="10 अंक मोबाइल नंबर" inputmode="numeric" maxlength="12" required>
+            </div>
+            <div id="modalLoginPhoneError" class="field-error-text"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">कक्षा / बैच चुनें</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <select id="modalLoginBatch" class="input-control">
+                <option value="नवोदय प्रवेश परीक्षा 2026-27 (कक्षा 6 बैच)">कक्षा 5 (नवोदय कक्षा 6 प्रवेश परीक्षा बैच)</option>
+                <option value="नवोदय पार्श्व प्रवेश परीक्षा 2026-27 (कक्षा 9 बैच)">कक्षा 8 (नवोदय कक्षा 9 पार्श्व प्रवेश बैच)</option>
+                <option value="अंकगणित व मानसिक योग्यता स्पीड-ट्रिक बैच">अंकगणित व मानसिक योग्यता स्पेशल बैच</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-saffron" style="width:100%; justify-content:center; padding:12px; font-size:1rem;">
+            <i class="fa-solid fa-right-to-bracket"></i> लॉगिन करें
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       MODAL 5: VIEW SUBMISSION & TEACHER FEEDBACK MODAL
+       ==================================================================== -->
+  <div class="modal-overlay" id="viewSubmissionModal">
+    <div class="modal-card" style="max-width:650px;">
+      <div class="modal-header">
+        <div>
+          <h3 id="viewSubHwTitle">गृहकार्य विवरण</h3>
+          <div id="viewSubStudentMeta" style="font-size:0.8rem; color:#64748b;"></div>
+        </div>
+        <button class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <div style="margin-bottom:14px;" id="viewSubStatusBadge"></div>
+
+        <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:14px; margin-bottom:16px;">
+          <h5 style="font-size:0.85rem; color:#64748b; margin-bottom:6px;">मेरा हल / उत्तर:</h5>
+          <pre id="viewSubAnswerText" style="font-family:inherit; white-space:pre-wrap; font-size:0.9rem; color:#334155; line-height:1.5;"></pre>
+
+          <div id="viewSubAutoGradeDetails" style="display:none;"></div>
+
+          <div id="viewSubStudentNoteWrap" style="display:none; margin-top:10px; background:#fffbeb; border:1px solid #fde68a; border-radius:8px; padding:8px 12px; font-size:0.84rem; color:#92400e;">
+            <strong>मेरी टिप्पणी:</strong> <span id="viewSubStudentNoteText"></span>
+          </div>
+
+          <div id="viewSubPhotoWrap" style="display:none; margin-top:12px; text-align:center;">
+            <h5 style="font-size:0.85rem; color:#64748b; margin-bottom:6px;">संलग्न फोटो:</h5>
+            <img id="viewSubPhoto" src="" style="max-height:220px; border-radius:8px; border:1px solid #cbd5e1; object-fit:contain;" alt="Attachment">
+          </div>
+        </div>
+
+        <!-- Teacher Feedback Box -->
+        <div id="viewSubTeacherFeedbackBox" style="display:none; background:#ecfdf5; border:1.5px solid #a7f3d0; border-radius:12px; padding:16px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <span style="font-size:0.85rem; font-weight:700; color:#047857;">
+              <i class="fa-solid fa-award"></i> शिक्षक श्री चंदर प्रकाश सर का मूल्यांकन:
+            </span>
+            <span style="font-size:1.15rem; font-weight:800; color:#047857;" id="viewSubMarksDisplay">20/20 अंक</span>
+          </div>
+          <p id="viewSubFeedbackText" style="font-size:0.9rem; color:#065f46; line-height:1.5; margin:0;"></p>
+          <div style="font-size:0.75rem; color:#047857; margin-top:6px;" id="viewSubGradedMeta"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       MODAL 6: UPLOAD / ADD STUDY NOTES & PDF
+       ==================================================================== -->
+  <div class="modal-overlay" id="addNoteModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-file-pdf" style="color:#ef4444;"></i> नया स्टडी नोट्स / PDF अपलोड करें</h3>
+        <button class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <form id="addNoteUploadForm">
+          <div class="form-group">
+            <label class="form-label">नोट्स का शीर्षक (Note Title) <span class="req">*</span></label>
+            <input type="text" id="newNoteTitle" class="input-control" placeholder="उदा: मानसिक योग्यता 10 अध्याय शॉर्टकट फॉर्मूला" required>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label">विषय (Subject) <span class="req">*</span></label>
+              <input type="text" id="newNoteSubject" class="input-control" placeholder="उदा: मानसिक योग्यता / अंकगणित" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">कक्षा (Class / Level) <span class="req">*</span></label>
+              <input type="text" id="newNoteClass" class="input-control" placeholder="उदा: JNVST Class 6 / 9" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">संक्षिप्त विवरण (Description)</label>
+            <textarea id="newNoteDesc" rows="2" class="input-control" placeholder="उदा: संपूर्ण सूत्र और हल प्रश्न..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">नोट्स सामग्री / सूत्र (Note Content)</label>
+            <textarea id="newNoteContent" rows="4" class="input-control" placeholder="महत्वपूर्ण सूत्र, ट्रिक्स या मुख्य बिंदु यहाँ लिखें..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">अपलोडकर्ता का नाम</label>
+            <input type="text" id="newNoteUploader" class="input-control" value="श्री चंदर प्रकाश सर (Navodaya Tuition)">
+          </div>
+
+          <button type="submit" class="btn-saffron" style="width:100%; justify-content:center; padding:12px;">
+            <i class="fa-solid fa-cloud-arrow-up"></i> नोट्स प्रकाशित करें
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       SITE FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      
+      <div class="footer-brand">
+        <h3><i class="fa-solid fa-graduation-cap" style="color:var(--saffron);"></i> नवोदय ट्यूशन क्लासेज (Navodaya Tuition)</h3>
+        <p>
+          मुख्य शिक्षक: <strong>श्री चंदर प्रकाश सर (Teacher Shri Chander Prakash)</strong><br>
+          जवाहर नवोदय विद्यालय प्रवेश परीक्षा (JNVST कक्षा 6 व 9) एवं बोर्ड परीक्षा तैयारी हेतु समर्पित ऑनलाइन ट्यूशन पोर्टल।
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>शीघ्र लिंक (Quick Links)</h4>
+        <ul>
+          <li><a href="#" data-nav-target="home">मुख्य पृष्ठ (Home)</a></li>
+          <li><a href="#" data-nav-target="student-portal">छात्र पोर्टल (Student Hub)</a></li>
+          <li><a href="#" data-nav-target="homework">गृहकार्य (Homework)</a></li>
+          <li><a href="#" data-nav-target="teacher-portal">शिक्षक पोर्टल (Teacher Portal)</a></li>
+          <li><a href="#" data-nav-target="notes">स्टडी नोट्स व PDF</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>शिक्षक संपर्क (Teacher Contact)</h4>
+        <ul>
+          <li><span>👤 श्री चंदर प्रकाश सर</span></li>
+          <li><a href="tel:8239092704" style="color:#e2e8f0;">📞 फोन: 8239092704</a></li>
+          <li><a href="https://wa.me/918239092704" target="_blank" rel="noopener noreferrer" style="color:#86efac;">💬 WhatsApp: 8239092704</a></li>
+          <li><a href="#" onclick="NavodayaChat.openVideoCallModal(); return false;" style="color:#c4b5fd;">📹 लाइव डाउट वीडियो कॉल</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 नवोदय ट्यूशन क्लासेज | मुख्य शिक्षक: श्री चंदर प्रकाश सर | "प्रज्ञानं ब्रह्म" | Made with ❤️ for all aspiring Navodayans</p>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       MODAL 7: NOTE READER MODAL
+       ==================================================================== -->
+  <div class="modal-overlay" id="noteReaderModal">
+    <div class="modal-card" style="max-width:740px;">
+      <div class="modal-header">
+        <h3 id="noteReaderTitle"><i class="fa-solid fa-book-open" style="color:var(--primary);"></i> स्टडी नोट्स</h3>
+        <button class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <div id="noteReaderBody"></div>
+        <div style="margin-top:16px; display:flex; justify-content:flex-end; gap:10px;">
+          <button type="button" class="btn-primary" id="btnReaderDownload">
+            <i class="fa-solid fa-cloud-arrow-down"></i> डाउनलोड करें
+          </button>
+          <button type="button" class="btn-primary btn-modal-dismiss" style="background:#f1f5f9; color:#334155;">बंद करें</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       MODAL 8: STUDENT PROGRESS REPORT MODAL (Teacher View)
+       ==================================================================== -->
+  <div class="modal-overlay" id="studentReportModal">
+    <div class="modal-card" style="max-width:650px;">
+      <div class="modal-header">
+        <h3 id="studentReportModalTitle"><i class="fa-solid fa-chart-line" style="color:#2563eb;"></i> छात्र प्रगति रिपोर्ट</h3>
+        <button class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body" id="studentReportModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       MODAL 9: ATTACHMENT LIGHTBOX PREVIEW MODAL
+       ==================================================================== -->
+  <div class="modal-overlay" id="attachmentPreviewModal">
+    <div class="modal-card" style="max-width:780px;">
+      <div class="modal-header">
+        <h3 id="attachmentPreviewTitle"><i class="fa-solid fa-image" style="color:#2563eb;"></i> संलग्न कॉपी</h3>
+        <button class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body" id="attachmentPreviewContent"></div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       MODAL 10: DOUBT VIDEO CALL & DIRECT CONTACT MODAL
+       ==================================================================== -->
+  <div class="modal-overlay" id="videoCallModal">
+    <div class="modal-card" style="max-width:480px;">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-video" style="color:#7c3aed;"></i> लाइव डाउट वीडियो कॉल</h3>
+        <button class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body" style="text-align:center;">
+        <div style="width:76px; height:76px; border-radius:50%; overflow:hidden; border:3px solid var(--saffron); margin:0 auto 12px;">
+          <img src="images/chander-prakash.jpg" alt="श्री चंदर प्रकाश सर" class="teacher-photo-circle">
+        </div>
+        <h4 style="color:var(--primary); margin-bottom:4px;">श्री चंदर प्रकाश सर (Chander Prakash Sir)</h4>
+        <p style="font-size:0.86rem; color:#64748b; margin-bottom:18px;">WhatsApp / फोन: <strong>8239092704</strong></p>
+
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <a href="https://meet.jit.si/NavodayaTuitionChanderPrakash8239092704" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%; justify-content:center; padding:13px; background:#7c3aed; font-size:0.96rem;">
+            <i class="fa-solid fa-video"></i> लाइव वीडियो कॉल रूम जॉइन करें (Free)
+          </a>
+          <a href="https://wa.me/918239092704?text=नमस्ते%20चंदर%20प्रकाश%20सर,%20मुझे%20नवोदय%20क्लास%20के%20डाउट%20के%20लिए%20वीडियो%20कॉल%20पर%20बात%20करनी%20है।" target="_blank" rel="noopener noreferrer" class="btn-saffron" style="width:100%; justify-content:center; padding:13px; background:#16a34a; border-color:#16a34a; font-size:0.96rem;">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp पर वीडियो कॉल / चैट करें
+          </a>
+          <a href="tel:8239092704" class="btn-primary" style="width:100%; justify-content:center; padding:12px; background:#0f2b5c;">
+            <i class="fa-solid fa-phone"></i> सीधे फोन कॉल करें (8239092704)
+          </a>
+        </div>
+
+        <p style="font-size:0.76rem; color:#64748b; margin-top:12px;">
+          नोट: WhatsApp चैट खुलने पर ऊपर दाईं ओर 📹 वीडियो कॉल आइकन दबाकर सर को तुरंत वीडियो कॉल मिला सकते हैं।
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/navodaya-data.js"></script>
+  <script src="js/navodaya-api.js"></script>
+  <script src="js/navodaya-homework.js"></script>
+  <script src="js/navodaya-app.js"></script>
+  <script src="js/navodaya-chat.js"></script>
+  <script src="js/navodaya-notes.js"></script>
+  <script src="js/navodaya-teachers.js"></script>
+  <script src="js/navodaya-admin.js"></script>
+
+</body>
+</html>

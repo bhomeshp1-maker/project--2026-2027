@@ -1,0 +1,38 @@
+{
+  "students": [
+    {
+      "id": "NVT-2026-001",
+      "name": "khim raj",
+      "phone": "8112239199",
+      "whatsapp": "8112239199",
+      "batch": "नवोदय प्रवेश परीक्षा 2026-27 (कक्षा 6 बैच)",
+      "classYear": "Class 5th",
+      "targetJnv": "JNV (नवोदय विद्यालय)",
+      "house": "aravali",
+      "joinedAt": "2026-12-24T04:30:24.988Z",
+      "lastLoginAt": "2026-12-24T04:30:24.988Z",
+      "lastActive": "आज, 10:00 am",
+      "loginCount": 1,
+      "totalSubmitted": 0
+    }
+  ],
+  "homework": [],
+  "submissions": [],
+  "notices": [
+    {
+      "id": "NOT-1798086676954",
+      "title": "kya kar raheho",
+      "date": "2026-12-24",
+      "time": "10:01 am",
+      "author": "श्री चंदर प्रकाश सर",
+      "content": "all  come fast",
+      "badge": "महत्वपूर्ण सूचना",
+      "type": "notice"
+    }
+  ],
+  "notes": [],
+  "chat": [],
+  "teachers": [],
+  "adminPin": "1234",
+  "updatedAt": "2026-12-24T04:31:16.957Z"
+}

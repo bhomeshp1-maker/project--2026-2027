@@ -1,0 +1,2 @@
+// BeSecure Initial Setup
+console.log("BeSecure platform starting...");
